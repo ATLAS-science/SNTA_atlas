@@ -1,0 +1,14 @@
+# SNTA 2022 (5th SNTA), held with HPDC 2022
+# source: https://sntaworkshop.github.io/2022/; dblp (conf/hpdc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+@session Session 1: Keynote | Jinoh Kim {Jinoh Kim Dblpbhxeaff}
+@keynote Understanding Parallel I/O Performance and Tuning | Suren Byna {Suren Byna Dblpifxbhie}
+@session Session 2 | Massimo Cafaro {Massimo Cafaro Dblpcxmassimocafaro}
+Redfish-Nagios: A Scalable Out-of-Band Data Center Monitoring Framework Based on Redfish Telemetry Model | Ghazanfar Ali {Ghazanfar Ali Dblpbjexhdaa}; Jon R. Hass {Jon R. Hass Dblpcbaxebjc}; Alan Sill {Alan Sill Dblpbddxcfea}; Elham Hojati {Elham Hojati Dblpbjcxbaih}; Tommy Dang {Tommy Dang Dblpjixihfg}; Yong Chen {Yong Chen Dblpghxgdfbyb}
+Predicting Slow Network Transfers in Scientific Computing | Robin Shao {Robin Shao Dblpchhxdjad}; Jinoh Kim {Jinoh Kim Dblpbhxeaff}; Alex Sim {Alex Sim Dblphfxeggg}; Kesheng Wu {Kesheng Wu Dblpdaxedjf}
+Access Trends of In-network Cache for Scientific Data | Ruize Han {Ruize Han Dblpcafxeacc}; Alex Sim {Alex Sim Dblphfxeggg}; Kesheng Wu {Kesheng Wu Dblpdaxedjf}; Inder Monga {Inder Monga Dblpdhxcfbd}; Chin Guok {Chin Guok Dblpfbxfahi}; Frank Würthwein {Frank Würthwein Dblpgjxfaaa}; Diego Davila {Diego Davila Dblpbjexgehb}; Justas Balcas {Justas Balcas Dblpcagxjjae}; Harvey B. Newman {Harvey B. Newman Dblpdexhaa}
+Janus: Lightweight Container Orchestration for High-performance Data Sharing | Ezra Kissel {Ezra Kissel Dblpdexdhja}
+@session Session 3 | Eric Chan-Tin {Eric Chan-Tin Dblpfixfefc}
+Predicting Phishing Victimization: Roles of Protective and Vulnerable Strategies and Decision-Making Styles | Eric Chan-Tin {Eric Chan-Tin Dblpfixfefc}; Loretta J. Stalans {Loretta J. Stalans Dblpdcaxjbce}; Spencer Johnston {Spencer Johnston Dblpcgxbaahh}; Daisy Reyes {Daisy Reyes Dblpdcaxiidf}; Shelia Kennison {Shelia Kennison Dblpdaexaidj}
+Studying Scientific Data Lifecycle in On-demand Distributed Storage Caches | Julian Bellavita {Julian Bellavita Dblpdcaxegjd}; Alex Sim {Alex Sim Dblphfxeggg}; Kesheng Wu {Kesheng Wu Dblpdaxedjf}; Inder Monga {Inder Monga Dblpdhxcfbd}; Chin Guok {Chin Guok Dblpfbxfahi}; Frank Würthwein {Frank Würthwein Dblpgjxfaaa}; Diego Davila {Diego Davila Dblpbjexgehb}
+The Variable-Weight MADM Algorithm for Wireless Network | Ning Li {Ning Li Dblpbexfebayd}; Xin Yuan {Xin Yuan Dblphixhbdyd}; José-Fernán Martínez {José-Fernán Martínez Dblpaaxggbe}; Zhaoxin Zhang {Zhaoxin Zhang Dblpbcbxecif}

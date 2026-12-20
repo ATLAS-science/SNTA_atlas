@@ -1,0 +1,9 @@
+# SNTA 2023 (6th SNTA), held with HPDC 2023
+# source: https://sntaworkshop.github.io/2023/; dblp (conf/hpdc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+@session Keynote and technical session | Kesheng Wu {Kesheng Wu Dblpdaxedjf}
+@keynote Understanding the Privacy Dimension of Wearables through Machine Learning-enabled Inferences | David Mohaisen {David Mohaisen Dblphaxcidc}
+Towards Securing UAV Flying Base Station: Misplacement Impact Analyses on Battery and Power | Sang-Yoon Chang {Sang-Yoon Chang Dblpigxbahfj}; Kyungmin Park {Kyungmin Park Dblpfgxgecb}; Jonghyun Kim {Jonghyun Kim Dblpjcxfjfbyf}; Jinoh Kim {Jinoh Kim Dblpbhxeaff}
+Insights into DoH: Traffic Classification for DNS over HTTPS in an Encrypted Network | Fatema Bannat Wala {Fatema Bannat Wala Dblpcjaxjfdi}; Scott Campbell {Scott Campbell Dblphhxecdd}; Mariam Kiran {Mariam Kiran Dblpigxfhi}
+Analyzing Transatlantic Network Traffic over Scientific Data Caches | Ziyue Deng {Ziyue Deng Dblpchcxagei}; Alex Sim {Alex Sim Dblphfxeggg}; Kesheng Wu {Kesheng Wu Dblpdaxedjf}; Chin Guok {Chin Guok Dblpfbxfahi}; Damian Hazen {Damian Hazen Dblpcdfxhaec}; Inder Monga {Inder Monga Dblpdhxcfbd}; Fabio Andrijauskas {Fabio Andrijauskas Dblpbfxhhig}; Frank Würthwein {Frank Würthwein Dblpgjxfaaa}; Derek Weitzel {Derek Weitzel Dblpbcjxffad}
+Evaluating Unbalanced Network Data for Attack Detection | Donghwoon Kwon {Donghwoon Kwon Dblpbdexgddd}; Rares-Mihail Neagu {Rares-Mihail Neagu Dblpdfdxdcdc}; Prem Rasakonda {Prem Rasakonda Dblpdfdxcjgj}; Jeong-Tak Ryu {Jeong-Tak Ryu Dblpjdxidig}; Jinoh Kim {Jinoh Kim Dblpbhxeaff}

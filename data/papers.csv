@@ -1,0 +1,67 @@
+edition,year,kind,title,people,session,programme
+1,2018,paper,A Computation Workload Characteristic Study of C-RAN,Yu-Cing Luo; Shih-Chun Huang; Jerry Chou; Bing-Liang Chen,,snta2018.txt
+1,2018,paper,Realistic Cover Traffic to Mitigate Website Fingerprinting Attacks,Weiqi Cui; Jiangmin Yu; Yanmin Gong; Eric Chan-Tin,,snta2018.txt
+1,2018,paper,Spatio-Temporal Analysis of HPC I/O and Connection Data,Jinhwan Choi; Alex Sim,,snta2018.txt
+1,2018,paper,Website Fingerprinting Attack Mitigation Using Traffic Morphing,Eric Chan-Tin; Taejoon Kim; Jinoh Kim,,snta2018.txt
+1,2018,paper,Modeling Data Transfers: Change Point and Anomaly Detection,Cecilia Dao; Xinyu Liu; Alex Sim; Craig Tull; Kesheng Wu,,snta2018.txt
+1,2018,paper,A Comprehensive Study of Wide Area Data Movement at a Scientific Computing Facility,Zhengchun Liu; Rajkumar Kettimuthu; Ian T. Foster; Yuanlai Liu,,snta2018.txt
+1,2018,paper,An Empirical Study on Network Anomaly Detection Using Convolutional Neural Networks,Donghwoon Kwon; Kathiravan Natarajan; Sang C. Suh; Hyunjoo Kim; Jinoh Kim,,snta2018.txt
+1,2018,keynote,Scientific Data Services Framework for Exascale Infrastructure,Kesheng Wu,,snta2018.txt
+2,2019,session,Session 1: Keynote,Jinoh Kim,,snta2019.txt
+2,2019,keynote,Performance and Security Challenges in Science Workflows,Dipak Ghosal,Session 1: Keynote,snta2019.txt
+2,2019,session,Session 2: Technical Session I,Alex Sim,,snta2019.txt
+2,2019,paper,Automatic Detection of Network Traffic Anomalies and Changes,Astha Syal; Alina Lazar; Jinoh Kim; Alex Sim; Kesheng Wu,Session 2: Technical Session I,snta2019.txt
+2,2019,paper,Time Series Analysis for Efficient Sample Transfers,Hemanta Sapkota; Bahadir A. Pehlivan; Engin Arslan,Session 2: Technical Session I,snta2019.txt
+2,2019,paper,Similarity-based Compression with Multidimensional Pattern Matching,Olivia Del Guercio; Rafael Orozco; Alex Sim; Kesheng Wu,Session 2: Technical Session I,snta2019.txt
+2,2019,paper,A Software Defined Network Design for Analyzing Streaming Data in Transit,Ying Liu; Dimitrios Katramatos,Session 2: Technical Session I,snta2019.txt
+2,2019,session,Session 3: Technical Session II,Alina Lazar,,snta2019.txt
+2,2019,paper,Understanding Parallel I/O Performance Trends Under Various HPC Configurations,Hanul Sung; Jiwoo Bang; Alex Sim; Kesheng Wu; Hyeonsang Eom,Session 3: Technical Session II,snta2019.txt
+2,2019,paper,Performance Prediction for Data Transfers in LCLS Workflow,Mengtian Jin; Youkow Homma; Alex Sim; Wilko Kroeger; Kesheng Wu,Session 3: Technical Session II,snta2019.txt
+2,2019,paper,Generating Labeled Flow Data from MAWILab Traces for Network Intrusion Detection,Jinoh Kim; Caitlin Sim; Jinhwan Choi,Session 3: Technical Session II,snta2019.txt
+2,2019,paper,Real-time Multi-process Tracing Decoder Architecture,Youngsoo Kim; Jonghyun Kim; Ikkyun Kim; Hyunchul Kim,Session 3: Technical Session II,snta2019.txt
+3,2020,keynote,Analytics-Driven Networking: When the Computer becomes the Network,Inder Monga,,snta2020.txt
+3,2020,paper,KDetect: Unsupervised Anomaly Detection for Cloud Systems Based on Time Series Clustering,Swati Sharma; Amadou Diarra; Frederico Alvares; Thomas Ropars,,snta2020.txt
+3,2020,paper,Data-driven Learning to Predict WAN Network Traffic,Nandini Krishnaswamy; Mariam Kiran; Kunal Singh; Bashir Mohammed,,snta2020.txt
+3,2020,paper,Feature Selection Improves Tree-based Classification for Wireless Intrusion Detection,Shilpa Bhandari; Avinash K. Kukreja; Alina Lazar; Alex Sim; Kesheng Wu,,snta2020.txt
+3,2020,paper,Using Machine Learning for Intent-based provisioning in High-Speed Science Networks,Hocine Mahtout; Mariam Kiran; Anu Mercian; Bashir Mohammed,,snta2020.txt
+3,2020,keynote,2020 Vision for Web Privacy,Eric Chan-Tin,,snta2020.txt
+3,2020,paper,HPC Workload Characterization Using Feature Selection and Clustering,Jiwoo Bang; Chungyong Kim; Kesheng Wu; Alex Sim; Suren Byna; Sunggon Kim; Hyeonsang Eom,,snta2020.txt
+3,2020,paper,Transfer Learning Approach for Botnet Detection Based on Recurrent Variational Autoencoder,Jeeyung Kim; Alex Sim; Jinoh Kim; Kesheng Wu; Jaegyoon Hahm,,snta2020.txt
+3,2020,paper,Finding the Optimal Reconfiguration for Network Function Virtualization Orchestration with Time-varied Workload,Satyajit Padhy; Jerry Chou,,snta2020.txt
+3,2020,paper,Evaluation of Deep Learning Models for Network Performance Prediction for Scientific Facilities,Makiya Nakashima; Alex Sim; Jinoh Kim,,snta2020.txt
+4,2021,session,Session 1: Keynote,Alex Sim,,snta2021.txt
+4,2021,keynote,INODE - Intelligence Open Data Exploration,Kurt Stockinger,Session 1: Keynote,snta2021.txt
+4,2021,session,Session 2,Massimo Cafaro,,snta2021.txt
+4,2021,paper,Evaluations of Network Performance Enhancement on Cloud-native Network Function,Yong-Xuan Huang; Jerry Chou,Session 2,snta2021.txt
+4,2021,paper,Analyzing Scientific Data Sharing Patterns for In-network Data Caching,Elizabeth Copps; Huiyi Zhang; Alex Sim; Kesheng Wu; Inder Monga; Chin Guok; Frank Würthwein; Diego Davila; Edgar Fajardo Hernandez,Session 2,snta2021.txt
+4,2021,paper,A Hybrid Virtual Network Function Placement Strategy for Maximizing the Profit of Network Service Deployment over Dynamic Workload,Chi-Chen Yang; Jerry Chou,Session 2,snta2021.txt
+4,2021,paper,Characterizing Resource Heterogeneity in Edge Devices for Deep Learning Inferences,Jianwei Hao; Piyush Subedi; In Kee Kim; Lakshmish Ramaswamy,Session 2,snta2021.txt
+4,2021,session,Session 3: Keynote,Jinoh Kim,,snta2021.txt
+4,2021,keynote,Recent Advances and Future Challenges for Network Function Virtualization Infrastructure,Jerry Chou,Session 3: Keynote,snta2021.txt
+4,2021,session,Session 4,Jinoh Kim,,snta2021.txt
+4,2021,paper,GPU-based Classification for Wireless Intrusion Detection,Alina Lazar; Alex Sim; Kesheng Wu,Session 4,snta2021.txt
+4,2021,paper,Programmable Per-Packet Network Telemetry: From Wire to Kafka at Scale,Zhang Liu; Bruce Mah; Yatish Kumar; Chin Guok; Richard Cziva,Session 4,snta2021.txt
+4,2021,paper,Access Patterns to Disk Cache for Large Scientific Archive,Yumeng Wang; Kesheng Wu; Alex Sim; Shinjae Yoo; Shigeki Misawa,Session 4,snta2021.txt
+5,2022,session,Session 1: Keynote,Jinoh Kim,,snta2022.txt
+5,2022,keynote,Understanding Parallel I/O Performance and Tuning,Suren Byna,Session 1: Keynote,snta2022.txt
+5,2022,session,Session 2,Massimo Cafaro,,snta2022.txt
+5,2022,paper,Redfish-Nagios: A Scalable Out-of-Band Data Center Monitoring Framework Based on Redfish Telemetry Model,Ghazanfar Ali; Jon R. Hass; Alan Sill; Elham Hojati; Tommy Dang; Yong Chen,Session 2,snta2022.txt
+5,2022,paper,Predicting Slow Network Transfers in Scientific Computing,Robin Shao; Jinoh Kim; Alex Sim; Kesheng Wu,Session 2,snta2022.txt
+5,2022,paper,Access Trends of In-network Cache for Scientific Data,Ruize Han; Alex Sim; Kesheng Wu; Inder Monga; Chin Guok; Frank Würthwein; Diego Davila; Justas Balcas; Harvey B. Newman,Session 2,snta2022.txt
+5,2022,paper,Janus: Lightweight Container Orchestration for High-performance Data Sharing,Ezra Kissel,Session 2,snta2022.txt
+5,2022,session,Session 3,Eric Chan-Tin,,snta2022.txt
+5,2022,paper,Predicting Phishing Victimization: Roles of Protective and Vulnerable Strategies and Decision-Making Styles,Eric Chan-Tin; Loretta J. Stalans; Spencer Johnston; Daisy Reyes; Shelia Kennison,Session 3,snta2022.txt
+5,2022,paper,Studying Scientific Data Lifecycle in On-demand Distributed Storage Caches,Julian Bellavita; Alex Sim; Kesheng Wu; Inder Monga; Chin Guok; Frank Würthwein; Diego Davila,Session 3,snta2022.txt
+5,2022,paper,The Variable-Weight MADM Algorithm for Wireless Network,Ning Li; Xin Yuan; José-Fernán Martínez; Zhaoxin Zhang,Session 3,snta2022.txt
+6,2023,session,Keynote and technical session,Kesheng Wu,,snta2023.txt
+6,2023,keynote,Understanding the Privacy Dimension of Wearables through Machine Learning-enabled Inferences,David Mohaisen,Keynote and technical session,snta2023.txt
+6,2023,paper,Towards Securing UAV Flying Base Station: Misplacement Impact Analyses on Battery and Power,Sang-Yoon Chang; Kyungmin Park; Jonghyun Kim; Jinoh Kim,Keynote and technical session,snta2023.txt
+6,2023,paper,Insights into DoH: Traffic Classification for DNS over HTTPS in an Encrypted Network,Fatema Bannat Wala; Scott Campbell; Mariam Kiran,Keynote and technical session,snta2023.txt
+6,2023,paper,Analyzing Transatlantic Network Traffic over Scientific Data Caches,Ziyue Deng; Alex Sim; Kesheng Wu; Chin Guok; Damian Hazen; Inder Monga; Fabio Andrijauskas; Frank Würthwein; Derek Weitzel,Keynote and technical session,snta2023.txt
+6,2023,paper,Evaluating Unbalanced Network Data for Attack Detection,Donghwoon Kwon; Rares-Mihail Neagu; Prem Rasakonda; Jeong-Tak Ryu; Jinoh Kim,Keynote and technical session,snta2023.txt
+7,2024,paper,Parallel and Distributed Frugal Tracking of a Quantile,Massimo Cafaro; Italo Epicoco; Marco Pulimeno,,snta2024.txt
+7,2024,paper,eGossip: Optimizing Resource Utilization in Gossip-Based Clusters through eBPF,Kuo-Guang Tsai; Jerry Chou,,snta2024.txt
+7,2024,paper,Defining the Boundaries for Endpoint Congestion Management in Networks for High-Performance Computing,Daniel Postigo; David Herreros; Eloy Barón; Cristóbal Camarero; Pablo Fuentes,,snta2024.txt
+7,2024,paper,Flying Base Station Channel Capacity,Sang-Yoon Chang; Kyungmin Park; Jonghyun Kim; Jinoh Kim,,snta2024.txt
+7,2024,paper,Accelerating Application Bulk Synchronous Writes in HPC Environments,Awais Khan; Christopher Zimmer; Scott Atchley; Ross Miller; Sarp Oral; Feiyi Wang,,snta2024.txt
+7,2024,keynote,Decentralized machine learning and the compute continuum,Marco Aldinucci,,snta2024.txt

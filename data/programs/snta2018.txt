@@ -1,0 +1,12 @@
+# SNTA 2018 (1st SNTA), held with ICDCS 2018
+# source: dblp (conf/icdcs); https://sntaworkshop.github.io/2018/ (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+A Computation Workload Characteristic Study of C-RAN | Yu-Cing Luo {Yu-Cing Luo Dblpcbhxjbca}; Shih-Chun Huang {Shih-Chun Huang Dblpcbhxjbci}; Jerry Chou {Jerry Chou Dblpiaxjiid}; Bing-Liang Chen {Bing-Liang Chen Dblpbbfxhafd}
+Realistic Cover Traffic to Mitigate Website Fingerprinting Attacks | Weiqi Cui {Weiqi Cui Dblpccdxgjbc}; Jiangmin Yu {Jiangmin Yu Dblpbehxbieg}; Yanmin Gong {Yanmin Gong Dblpbefxgfadyb}; Eric Chan-Tin {Eric Chan-Tin Dblpfixfefc}
+Spatio-Temporal Analysis of HPC I/O and Connection Data | Jinhwan Choi {Jinhwan Choi Dblpccdxgihc}; Alex Sim {Alex Sim Dblphfxeggg}
+Website Fingerprinting Attack Mitigation Using Traffic Morphing | Eric Chan-Tin {Eric Chan-Tin Dblpfixfefc}; Taejoon Kim {Taejoon Kim Dblpccxdeid}; Jinoh Kim {Jinoh Kim Dblpbhxeaff}
+Modeling Data Transfers: Change Point and Anomaly Detection | Cecilia Dao {Cecilia Dao Dblpccdxgijb}; Xinyu Liu {Xinyu Liu Dblpjixhdi}; Alex Sim {Alex Sim Dblphfxeggg}; Craig Tull {Craig Tull Dblpbfxfabj}; Kesheng Wu {Kesheng Wu Dblpdaxedjf}
+A Comprehensive Study of Wide Area Data Movement at a Scientific Computing Facility | Zhengchun Liu {Zhengchun Liu Dblpbdixieie}; Rajkumar Kettimuthu {Rajkumar Kettimuthu Dblpjdxhfg}; Ian T. Foster {Ian T. Foster Dblpfxiantfoster}; Yuanlai Liu {Yuanlai Liu Dblpcaixbici}
+An Empirical Study on Network Anomaly Detection Using Convolutional Neural Networks | Donghwoon Kwon {Donghwoon Kwon Dblpbdexgddd}; Kathiravan Natarajan {Kathiravan Natarajan Dblpcbhxcjbe}; Sang C. Suh {Sang C. Suh Dblpdhxgfhf}; Hyunjoo Kim {Hyunjoo Kim Dblpaixfaig}; Jinoh Kim {Jinoh Kim Dblpbhxeaff}
+@keynote Scientific Data Services Framework for Exascale Infrastructure | Kesheng Wu {Kesheng Wu Dblpdaxedjf}

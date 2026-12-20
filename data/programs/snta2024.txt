@@ -1,0 +1,10 @@
+# SNTA 2024 (7th SNTA), held with HPDC 2024
+# source: dblp (conf/snta); https://sntaworkshop.github.io/2024/ (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Parallel and Distributed Frugal Tracking of a Quantile | Massimo Cafaro {Massimo Cafaro Dblpcxmassimocafaro}; Italo Epicoco {Italo Epicoco Dblpbdxcbhb}; Marco Pulimeno {Marco Pulimeno Dblpccxghg}
+eGossip: Optimizing Resource Utilization in Gossip-Based Clusters through eBPF | Kuo-Guang Tsai {Kuo-Guang Tsai Dblpdjaxebji}; Jerry Chou {Jerry Chou Dblpiaxjiid}
+Defining the Boundaries for Endpoint Congestion Management in Networks for High-Performance Computing | Daniel Postigo {Daniel Postigo Dblpdhgxbeji}; David Herreros {David Herreros Dblpdccxjjfa}; Eloy Barón {Eloy Barón Dblpdjaxdjac}; Cristóbal Camarero {Cristóbal Camarero Dblpfaxicd}; Pablo Fuentes {Pablo Fuentes Dblpbcbxbjcj}
+Flying Base Station Channel Capacity | Sang-Yoon Chang {Sang-Yoon Chang Dblpigxbahfj}; Kyungmin Park {Kyungmin Park Dblpfgxgecb}; Jonghyun Kim {Jonghyun Kim Dblpjcxfjfbyf}; Jinoh Kim {Jinoh Kim Dblpbhxeaff}
+Accelerating Application Bulk Synchronous Writes in HPC Environments | Awais Khan {Awais Khan Dblpbiaxceejyc}; Christopher Zimmer {Christopher Zimmer Dblpbcxjadcyb}; Scott Atchley {Scott Atchley Dblpddxddad}; Ross Miller {Ross Miller Dblpchxibec}; Sarp Oral {Sarp Oral Dblpgbxfbhi}; Feiyi Wang {Feiyi Wang Dblpijxbbba}
+@keynote Decentralized machine learning and the compute continuum | Marco Aldinucci {Marco Aldinucci Dblphfxfcej}

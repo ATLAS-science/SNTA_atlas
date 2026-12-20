@@ -1,0 +1,16 @@
+# SNTA 2021 (4th SNTA), held with HPDC 2021
+# source: https://sntaworkshop.github.io/2021/; dblp (conf/hpdc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+@session Session 1: Keynote | Alex Sim {Alex Sim Dblphfxeggg}
+@keynote INODE - Intelligence Open Data Exploration | Kurt Stockinger {Kurt Stockinger Dblpdixfbef}
+@session Session 2 | Massimo Cafaro {Massimo Cafaro Dblpcxmassimocafaro}
+Evaluations of Network Performance Enhancement on Cloud-native Network Function | Yong-Xuan Huang {Yong-Xuan Huang Dblpcjfxjijh}; Jerry Chou {Jerry Chou Dblpiaxjiid}
+Analyzing Scientific Data Sharing Patterns for In-network Data Caching | Elizabeth Copps {Elizabeth Copps Dblpcjcxdchf}; Huiyi Zhang {Huiyi Zhang Dblpbjxehai}; Alex Sim {Alex Sim Dblphfxeggg}; Kesheng Wu {Kesheng Wu Dblpdaxedjf}; Inder Monga {Inder Monga Dblpdhxcfbd}; Chin Guok {Chin Guok Dblpfbxfahi}; Frank Würthwein {Frank Würthwein Dblpgjxfaaa}; Diego Davila {Diego Davila Dblpbjexgehb}; Edgar Fajardo Hernandez {Edgar Fajardo Hernandez Dblpadxbadej}
+A Hybrid Virtual Network Function Placement Strategy for Maximizing the Profit of Network Service Deployment over Dynamic Workload | Chi-Chen Yang {Chi-Chen Yang Dblpcjfxjcea}; Jerry Chou {Jerry Chou Dblpiaxjiid}
+Characterizing Resource Heterogeneity in Edge Devices for Deep Learning Inferences | Jianwei Hao {Jianwei Hao Dblpcjfxjfhi}; Piyush Subedi {Piyush Subedi Dblpcjfxjihg}; In Kee Kim {In Kee Kim Dblpjgxgj}; Lakshmish Ramaswamy {Lakshmish Ramaswamy Dblprxlakshmishramaswamy}
+@session Session 3: Keynote | Jinoh Kim {Jinoh Kim Dblpbhxeaff}
+@keynote Recent Advances and Future Challenges for Network Function Virtualization Infrastructure | Jerry Chou {Jerry Chou Dblpiaxjiid}
+@session Session 4 | Jinoh Kim {Jinoh Kim Dblpbhxeaff}
+GPU-based Classification for Wireless Intrusion Detection | Alina Lazar {Alina Lazar Dblpjdxfgdf}; Alex Sim {Alex Sim Dblphfxeggg}; Kesheng Wu {Kesheng Wu Dblpdaxedjf}
+Programmable Per-Packet Network Telemetry: From Wire to Kafka at Scale | Zhang Liu {Zhang Liu Dblpabxiaceyi}; Bruce Mah {Bruce Mah Dblpcjfxjiai}; Yatish Kumar {Yatish Kumar Dblpffxcdcd}; Chin Guok {Chin Guok Dblpfbxfahi}; Richard Cziva {Richard Cziva Dblpbfexicaj}
+Access Patterns to Disk Cache for Large Scientific Archive | Yumeng Wang {Yumeng Wang Dblpbedxbdaf}; Kesheng Wu {Kesheng Wu Dblpdaxedjf}; Alex Sim {Alex Sim Dblphfxeggg}; Shinjae Yoo {Shinjae Yoo Dblpgjxbagc}; Shigeki Misawa {Shigeki Misawa Dblpcjfxjfda}
