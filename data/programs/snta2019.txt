@@ -1,0 +1,15 @@
+# SNTA 2019 (2nd SNTA), held with HPDC 2019
+# source: https://sntaworkshop.github.io/2019/; dblp (conf/hpdc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+@session Session 1: Keynote | Jinoh Kim {Jinoh Kim Dblpbhxeaff}
+@keynote Performance and Security Challenges in Science Workflows | Dipak Ghosal {Dipak Ghosal Dblpffxeech}
+@session Session 2: Technical Session I | Alex Sim {Alex Sim Dblphfxeggg}
+Automatic Detection of Network Traffic Anomalies and Changes | Astha Syal {Astha Syal Dblpcedxgcce}; Alina Lazar {Alina Lazar Dblpjdxfgdf}; Jinoh Kim {Jinoh Kim Dblpbhxeaff}; Alex Sim {Alex Sim Dblphfxeggg}; Kesheng Wu {Kesheng Wu Dblpdaxedjf}
+Time Series Analysis for Efficient Sample Transfers | Hemanta Sapkota {Hemanta Sapkota Dblpbeexfiga}; Bahadir A. Pehlivan {Bahadir A. Pehlivan Dblpcadxeiie}; Engin Arslan {Engin Arslan Dblpifxjegj}
+Similarity-based Compression with Multidimensional Pattern Matching | Olivia Del Guercio {Olivia Del Guercio Dblpcebxaddf}; Rafael Orozco {Rafael Orozco Dblpccgxabjg}; Alex Sim {Alex Sim Dblphfxeggg}; Kesheng Wu {Kesheng Wu Dblpdaxedjf}
+A Software Defined Network Design for Analyzing Streaming Data in Transit | Ying Liu {Ying Liu Dblpjbxbbc}; Dimitrios Katramatos {Dimitrios Katramatos Dblpghxdjhd}
+@session Session 3: Technical Session II | Alina Lazar {Alina Lazar Dblpjdxfgdf}
+Understanding Parallel I/O Performance Trends Under Various HPC Configurations | Hanul Sung {Hanul Sung Dblpbifxcfga}; Jiwoo Bang {Jiwoo Bang Dblpcedxgcbe}; Alexander Sim {Alex Sim Dblphfxeggg}; Kesheng Wu {Kesheng Wu Dblpdaxedjf}; Hyeonsang Eom {Hyeonsang Eom Dblpfexbehg}
+Performance Prediction for Data Transfers in LCLS Workflow | Mengtian Jin {Mengtian Jin Dblpcedxgcbj}; Youkow Homma {Youkow Homma Dblpcaaxhhcf}; Alex Sim {Alex Sim Dblphfxeggg}; Wilko Kroeger {Wilko Kroeger Dblpefxgfga}; Kesheng Wu {Kesheng Wu Dblpdaxedjf}
+Generating Labeled Flow Data from MAWILab Traces for Network Intrusion Detection | Jinoh Kim {Jinoh Kim Dblpbhxeaff}; Caitlin Sim {Caitlin Sim Dblpccixgjdh}; Jinhwan Choi {Jinhwan Choi Dblpccdxgihc}
+Real-time Multi-process Tracing Decoder Architecture | Youngsoo Kim {Youngsoo Kim Dblpcbxgiadyc}; Jonghyun Kim {Jonghyun Kim Dblpjcxfjfbyf}; Ikkyun Kim {Ikkyun Kim Dblpcdxghba}; Hyunchul Kim {Hyunchul Kim Dblpgixfhjg}

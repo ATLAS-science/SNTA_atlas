@@ -1,0 +1,9 @@
+# One row per edition of SNTA. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2018	1	icdcs	July 2, 2018	Vienna, Austria	https://sntaworkshop.github.io/2018/
+2	2019	2	hpdc	June 25, 2019	Phoenix, Arizona, USA	https://sntaworkshop.github.io/2019/
+3	2020	3	hpdc	June 24, 2020	online (HPDC 2020, Stockholm, Sweden)	https://sntaworkshop.github.io/2020/
+4	2021	4	hpdc	June 21, 2021	online (HPDC 2021, Stockholm, Sweden)	https://sntaworkshop.github.io/2021/
+5	2022	5	hpdc	June 30, 2022	Minneapolis, Minnesota, USA	https://sntaworkshop.github.io/2022/
+6	2023	6	hpdc	June 20, 2023	Orlando, Florida, USA	https://sntaworkshop.github.io/2023/
+7	2024	7	hpdc	June 4, 2024	Pisa, Italy	https://sntaworkshop.github.io/2024/

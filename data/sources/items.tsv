@@ -1,0 +1,68 @@
+# One row per programme item of SNTA. Read by tools/import_items.py.
+year	kind	title	people	source
+2018	paper	A Computation Workload Characteristic Study of C-RAN	Yu-Cing Luo#217/9120;Shih-Chun Huang#217/9128;Jerry Chou#80/9883;Bing-Liang Chen#115/7053	dblp:conf/icdcs/LuoHCC18
+2018	paper	Realistic Cover Traffic to Mitigate Website Fingerprinting Attacks	Weiqi Cui#223/6912;Jiangmin Yu#147/1846;Yanmin Gong#145/6503-1;Eric Chan-Tin#58/5452	dblp:conf/icdcs/CuiYGC18
+2018	paper	Spatio-Temporal Analysis of HPC I/O and Connection Data	Jinhwan Choi#223/6872;Alex Sim#75/4666	dblp:conf/icdcs/ChoiS18
+2018	paper	Website Fingerprinting Attack Mitigation Using Traffic Morphing	Eric Chan-Tin#58/5452;Taejoon Kim#22/3483;Jinoh Kim#17/4055	dblp:conf/icdcs/Chan-TinKK18
+2018	paper	Modeling Data Transfers: Change Point and Anomaly Detection	Cecilia Dao#223/6891;Xinyu Liu#98/738;Alex Sim#75/4666;Craig Tull#15/5019;Kesheng Wu#30/4395	dblp:conf/icdcs/DaoLSTW18
+2018	paper	A Comprehensive Study of Wide Area Data Movement at a Scientific Computing Facility	Zhengchun Liu#138/8484;Rajkumar Kettimuthu#93/756;Ian T. Foster#f/IanTFoster;Yuanlai Liu#208/1828	dblp:conf/icdcs/LiuKFL18
+2018	paper	An Empirical Study on Network Anomaly Detection Using Convolutional Neural Networks	Donghwoon Kwon#134/6333;Kathiravan Natarajan#217/2914;Sang C. Suh#37/6575;Hyunjoo Kim#08/5086;Jinoh Kim#17/4055	dblp:conf/icdcs/KwonNSKK18
+2018	keynote	Scientific Data Services Framework for Exascale Infrastructure	Kesheng Wu#30/4395	https://sntaworkshop.github.io/2018/
+2019	session	Session 1: Keynote	Jinoh Kim#17/4055	https://sntaworkshop.github.io/2019/
+2019	keynote	Performance and Security Challenges in Science Workflows	Dipak Ghosal#55/4427	dblp:conf/hpdc/Ghosal19
+2019	session	Session 2: Technical Session I	Alex Sim#75/4666	https://sntaworkshop.github.io/2019/
+2019	paper	Automatic Detection of Network Traffic Anomalies and Changes	Astha Syal#243/6224;Alina Lazar#93/5635;Jinoh Kim#17/4055;Alex Sim#75/4666;Kesheng Wu#30/4395	dblp:conf/hpdc/SyalLKSW19
+2019	paper	Time Series Analysis for Efficient Sample Transfers	Hemanta Sapkota#144/5860;Bahadir A. Pehlivan#203/4884;Engin Arslan#85/9469	dblp:conf/hpdc/SapkotaPA19
+2019	paper	Similarity-based Compression with Multidimensional Pattern Matching	Olivia Del Guercio#241/0335;Rafael Orozco#226/0196;Alex Sim#75/4666;Kesheng Wu#30/4395	dblp:conf/hpdc/GuercioOSW19
+2019	paper	A Software Defined Network Design for Analyzing Streaming Data in Transit	Ying Liu#91/112;Dimitrios Katramatos#67/3973	dblp:conf/hpdc/LiuK19
+2019	session	Session 3: Technical Session II	Alina Lazar#93/5635	https://sntaworkshop.github.io/2019/
+2019	paper	Understanding Parallel I/O Performance Trends Under Various HPC Configurations	Hanul Sung#185/2560;Jiwoo Bang#243/6214;Alexander Sim#75/4666;Kesheng Wu#30/4395;Hyeonsang Eom#54/1476	dblp:conf/hpdc/SungBSWE19
+2019	paper	Performance Prediction for Data Transfers in LCLS Workflow	Mengtian Jin#243/6219;Youkow Homma#200/7725;Alex Sim#75/4666;Wilko Kroeger#45/6560;Kesheng Wu#30/4395	dblp:conf/hpdc/JinHSKW19
+2019	paper	Generating Labeled Flow Data from MAWILab Traces for Network Intrusion Detection	Jinoh Kim#17/4055;Caitlin Sim#228/6937;Jinhwan Choi#223/6872	dblp:conf/hpdc/KimSC19
+2019	paper	Real-time Multi-process Tracing Decoder Architecture	Youngsoo Kim#21/6803-2;Jonghyun Kim#92/5951-5;Ikkyun Kim#23/6710;Hyunchul Kim#68/5796	dblp:conf/hpdc/KimKKK19
+2020	keynote	Analytics-Driven Networking: When the Computer becomes the Network	Inder Monga#37/2513	dblp:conf/hpdc/Monga20
+2020	paper	KDetect: Unsupervised Anomaly Detection for Cloud Systems Based on Time Series Clustering	Swati Sharma#49/7425-3;Amadou Diarra#139/0396;Frederico Alvares#167/5053;Thomas Ropars#54/6292	dblp:conf/hpdc/SharmaDAR20
+2020	paper	Data-driven Learning to Predict WAN Network Traffic	Nandini Krishnaswamy#252/1033;Mariam Kiran#86/578;Kunal Singh#165/9754;Bashir Mohammed#155/9968	dblp:conf/hpdc/KrishnaswamyKSM20
+2020	paper	Feature Selection Improves Tree-based Classification for Wireless Intrusion Detection	Shilpa Bhandari#267/7492;Avinash K. Kukreja#267/7489;Alina Lazar#93/5635;Alex Sim#75/4666;Kesheng Wu#30/4395	dblp:conf/hpdc/BhandariKLSW20
+2020	paper	Using Machine Learning for Intent-based provisioning in High-Speed Science Networks	Hocine Mahtout#267/7491;Mariam Kiran#86/578;Anu Mercian#138/9228;Bashir Mohammed#155/9968	dblp:conf/hpdc/MahtoutKMM20
+2020	keynote	2020 Vision for Web Privacy	Eric Chan-Tin#58/5452	dblp:conf/hpdc/Chan-Tin20
+2020	paper	HPC Workload Characterization Using Feature Selection and Clustering	Jiwoo Bang#243/6214;Chungyong Kim#267/7490;Kesheng Wu#30/4395;Alex Sim#75/4666;Suren Byna#85/1784;Sunggon Kim#83/3168;Hyeonsang Eom#54/1476	dblp:conf/hpdc/BangKWSBKE20
+2020	paper	Transfer Learning Approach for Botnet Detection Based on Recurrent Variational Autoencoder	Jeeyung Kim#245/3555;Alex Sim#75/4666;Jinoh Kim#17/4055;Kesheng Wu#30/4395;Jaegyoon Hahm#12/2574	dblp:conf/hpdc/KimSKWH20
+2020	paper	Finding the Optimal Reconfiguration for Network Function Virtualization Orchestration with Time-varied Workload	Satyajit Padhy#175/5811;Jerry Chou#80/9883	dblp:conf/hpdc/PadhyC20
+2020	paper	Evaluation of Deep Learning Models for Network Performance Prediction for Scientific Facilities	Makiya Nakashima#251/9057;Alex Sim#75/4666;Jinoh Kim#17/4055	dblp:conf/hpdc/NakashimaSK20
+2021	session	Session 1: Keynote	Alex Sim#75/4666	https://sntaworkshop.github.io/2021/
+2021	keynote	INODE - Intelligence Open Data Exploration	Kurt Stockinger#38/5145	dblp:conf/hpdc/Stockinger21
+2021	session	Session 2	Massimo Cafaro#c/MassimoCafaro	https://sntaworkshop.github.io/2021/
+2021	paper	Evaluations of Network Performance Enhancement on Cloud-native Network Function	Yong-Xuan Huang#295/9897;Jerry Chou#80/9883	dblp:conf/hpdc/HuangC21
+2021	paper	Analyzing Scientific Data Sharing Patterns for In-network Data Caching	Elizabeth Copps#292/3275;Huiyi Zhang#19/4708;Alex Sim#75/4666;Kesheng Wu#30/4395;Inder Monga#37/2513;Chin Guok#51/5078;Frank Würthwein#69/5000;Diego Davila#194/6471;Edgar Fajardo Hernandez#03/10349	dblp:conf/hpdc/CoppsZSWMGWDH21
+2021	paper	A Hybrid Virtual Network Function Placement Strategy for Maximizing the Profit of Network Service Deployment over Dynamic Workload	Chi-Chen Yang#295/9240;Jerry Chou#80/9883	dblp:conf/hpdc/YangC21
+2021	paper	Characterizing Resource Heterogeneity in Edge Devices for Deep Learning Inferences	Jianwei Hao#295/9578;Piyush Subedi#295/9876;In Kee Kim#96/69;Lakshmish Ramaswamy#r/LakshmishRamaswamy	dblp:conf/hpdc/HaoSKR21
+2021	session	Session 3: Keynote	Jinoh Kim#17/4055	https://sntaworkshop.github.io/2021/
+2021	keynote	Recent Advances and Future Challenges for Network Function Virtualization Infrastructure	Jerry Chou#80/9883	dblp:conf/hpdc/Chou21
+2021	session	Session 4	Jinoh Kim#17/4055	https://sntaworkshop.github.io/2021/
+2021	paper	GPU-based Classification for Wireless Intrusion Detection	Alina Lazar#93/5635;Alex Sim#75/4666;Kesheng Wu#30/4395	dblp:conf/hpdc/LazarSW21
+2021	paper	Programmable Per-Packet Network Telemetry: From Wire to Kafka at Scale	Zhang Liu#01/8024-8;Bruce Mah#295/9808;Yatish Kumar#55/2323;Chin Guok#51/5078;Richard Cziva#154/8209	dblp:conf/hpdc/LiuMKGC21
+2021	paper	Access Patterns to Disk Cache for Large Scientific Archive	Yumeng Wang#143/1305;Kesheng Wu#30/4395;Alex Sim#75/4666;Shinjae Yoo#69/1062;Shigeki Misawa#295/9530	dblp:conf/hpdc/WangWSYM21
+2022	session	Session 1: Keynote	Jinoh Kim#17/4055	https://sntaworkshop.github.io/2022/
+2022	keynote	Understanding Parallel I/O Performance and Tuning	Suren Byna#85/1784	dblp:conf/hpdc/Byna22
+2022	session	Session 2	Massimo Cafaro#c/MassimoCafaro	https://sntaworkshop.github.io/2022/
+2022	paper	Redfish-Nagios: A Scalable Out-of-Band Data Center Monitoring Framework Based on Redfish Telemetry Model	Ghazanfar Ali#194/7300;Jon R. Hass#210/4192;Alan Sill#133/2540;Elham Hojati#192/1087;Tommy Dang#98/8756;Yong Chen#67/6351-1	dblp:conf/hpdc/AliHSHDC22
+2022	paper	Predicting Slow Network Transfers in Scientific Computing	Robin Shao#277/3903;Jinoh Kim#17/4055;Alex Sim#75/4666;Kesheng Wu#30/4395	dblp:conf/hpdc/ShaoKSW22
+2022	paper	Access Trends of In-network Cache for Scientific Data	Ruize Han#205/4022;Alex Sim#75/4666;Kesheng Wu#30/4395;Inder Monga#37/2513;Chin Guok#51/5078;Frank Würthwein#69/5000;Diego Davila#194/6471;Justas Balcas#206/9904;Harvey B. Newman#34/700	dblp:conf/hpdc/HanSWMGWDBN22
+2022	paper	Janus: Lightweight Container Orchestration for High-performance Data Sharing	Ezra Kissel#34/3790	dblp:conf/hpdc/Kissel22
+2022	session	Session 3	Eric Chan-Tin#58/5452	https://sntaworkshop.github.io/2022/
+2022	paper	Predicting Phishing Victimization: Roles of Protective and Vulnerable Strategies and Decision-Making Styles	Eric Chan-Tin#58/5452;Loretta J. Stalans#320/9124;Spencer Johnston#26/10077;Daisy Reyes#320/8835;Shelia Kennison#304/0839	dblp:conf/hpdc/Chan-TinSJRK22
+2022	paper	Studying Scientific Data Lifecycle in On-demand Distributed Storage Caches	Julian Bellavita#320/4693;Alex Sim#75/4666;Kesheng Wu#30/4395;Inder Monga#37/2513;Chin Guok#51/5078;Frank Würthwein#69/5000;Diego Davila#194/6471	dblp:conf/hpdc/BellavitaSWMGWD22
+2022	paper	The Variable-Weight MADM Algorithm for Wireless Network	Ning Li#14/5410-3;Xin Yuan#78/713-3;José-Fernán Martínez#00/6614;Zhaoxin Zhang#121/4285	dblp:conf/hpdc/LiYMZ22
+2023	session	Keynote and technical session	Kesheng Wu#30/4395	https://sntaworkshop.github.io/2023/
+2023	keynote	Understanding the Privacy Dimension of Wearables through Machine Learning-enabled Inferences	David Mohaisen#70/2832	dblp:conf/hpdc/Mohaisen23
+2023	paper	Towards Securing UAV Flying Base Station: Misplacement Impact Analyses on Battery and Power	Sang-Yoon Chang#86/10759;Kyungmin Park#56/6421;Jonghyun Kim#92/5951-5;Jinoh Kim#17/4055	dblp:conf/hpdc/ChangPKK23
+2023	paper	Insights into DoH: Traffic Classification for DNS over HTTPS in an Encrypted Network	Fatema Bannat Wala#290/9538;Scott Campbell#77/4233;Mariam Kiran#86/578	dblp:conf/hpdc/WalaCK23
+2023	paper	Analyzing Transatlantic Network Traffic over Scientific Data Caches	Ziyue Deng#272/0648;Alex Sim#75/4666;Kesheng Wu#30/4395;Chin Guok#51/5078;Damian Hazen#235/7042;Inder Monga#37/2513;Fabio Andrijauskas#15/7786;Frank Würthwein#69/5000;Derek Weitzel#129/5503	dblp:conf/hpdc/DengSWGHMAWW23
+2023	paper	Evaluating Unbalanced Network Data for Attack Detection	Donghwoon Kwon#134/6333;Rares-Mihail Neagu#353/3232;Prem Rasakonda#353/2969;Jeong-Tak Ryu#93/8386;Jinoh Kim#17/4055	dblp:conf/hpdc/KwonNRRK23
+2024	paper	Parallel and Distributed Frugal Tracking of a Quantile	Massimo Cafaro#c/MassimoCafaro;Italo Epicoco#13/2171;Marco Pulimeno#22/676	dblp:conf/snta/CafaroEP24
+2024	paper	eGossip: Optimizing Resource Utilization in Gossip-Based Clusters through eBPF	Kuo-Guang Tsai#390/4198;Jerry Chou#80/9883	dblp:conf/snta/TsaiC24
+2024	paper	Defining the Boundaries for Endpoint Congestion Management in Networks for High-Performance Computing	Daniel Postigo#376/1498;David Herreros#322/9950;Eloy Barón#390/3902;Cristóbal Camarero#50/823;Pablo Fuentes#121/1929	dblp:conf/snta/PostigoHBC024
+2024	paper	Flying Base Station Channel Capacity	Sang-Yoon Chang#86/10759;Kyungmin Park#56/6421;Jonghyun Kim#92/5951-5;Jinoh Kim#17/4055	dblp:conf/snta/ChangPKK24
+2024	paper	Accelerating Application Bulk Synchronous Writes in HPC Environments	Awais Khan#180/2449-2;Christopher Zimmer#12/9032-1;Scott Atchley#33/3303;Ross Miller#27/8142;Sarp Oral#61/5178;Feiyi Wang#89/1110	dblp:conf/snta/00020AMOW24
+2024	keynote	Decentralized machine learning and the compute continuum	Marco Aldinucci#75/5249	https://sntaworkshop.github.io/2024/

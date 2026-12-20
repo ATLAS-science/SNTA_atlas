@@ -1,0 +1,14 @@
+# SNTA 2020 (3rd SNTA), held with HPDC 2020
+# source: dblp (conf/hpdc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@keynote Analytics-Driven Networking: When the Computer becomes the Network | Inder Monga {Inder Monga Dblpdhxcfbd}
+KDetect: Unsupervised Anomaly Detection for Cloud Systems Based on Time Series Clustering | Swati Sharma {Swati Sharma Dblpejxhecfyd}; Amadou Diarra {Amadou Diarra Dblpbdjxadjg}; Frederico Alvares {Frederico Alvares Dblpbghxfafd}; Thomas Ropars {Thomas Ropars Dblpfexgcjc}
+Data-driven Learning to Predict WAN Network Traffic | Nandini Krishnaswamy {Nandini Krishnaswamy Dblpcfcxbadd}; Mariam Kiran {Mariam Kiran Dblpigxfhi}; Kunal Singh {Kunal Singh Dblpbgfxjhfe}; Bashir Mohammed {Bashir Mohammed Dblpbffxjjgi}
+Feature Selection Improves Tree-based Classification for Wireless Intrusion Detection | Shilpa Bhandari {Shilpa Bhandari Dblpcghxhejc}; Avinash K. Kukreja {Avinash K. Kukreja Dblpcghxheij}; Alina Lazar {Alina Lazar Dblpjdxfgdf}; Alex Sim {Alex Sim Dblphfxeggg}; Kesheng Wu {Kesheng Wu Dblpdaxedjf}
+Using Machine Learning for Intent-based provisioning in High-Speed Science Networks | Hocine Mahtout {Hocine Mahtout Dblpcghxhejb}; Mariam Kiran {Mariam Kiran Dblpigxfhi}; Anu Mercian {Anu Mercian Dblpbdixjcci}; Bashir Mohammed {Bashir Mohammed Dblpbffxjjgi}
+@keynote 2020 Vision for Web Privacy | Eric Chan-Tin {Eric Chan-Tin Dblpfixfefc}
+HPC Workload Characterization Using Feature Selection and Clustering | Jiwoo Bang {Jiwoo Bang Dblpcedxgcbe}; Chungyong Kim {Chungyong Kim Dblpcghxheja}; Kesheng Wu {Kesheng Wu Dblpdaxedjf}; Alex Sim {Alex Sim Dblphfxeggg}; Suren Byna {Suren Byna Dblpifxbhie}; Sunggon Kim {Sunggon Kim Dblpidxdbgi}; Hyeonsang Eom {Hyeonsang Eom Dblpfexbehg}
+Transfer Learning Approach for Botnet Detection Based on Recurrent Variational Autoencoder | Jeeyung Kim {Jeeyung Kim Dblpcefxdfff}; Alex Sim {Alex Sim Dblphfxeggg}; Jinoh Kim {Jinoh Kim Dblpbhxeaff}; Kesheng Wu {Kesheng Wu Dblpdaxedjf}; Jaegyoon Hahm {Jaegyoon Hahm Dblpbcxcfhe}
+Finding the Optimal Reconfiguration for Network Function Virtualization Orchestration with Time-varied Workload | Satyajit Padhy {Satyajit Padhy Dblpbhfxfibb}; Jerry Chou {Jerry Chou Dblpiaxjiid}
+Evaluation of Deep Learning Models for Network Performance Prediction for Scientific Facilities | Makiya Nakashima {Makiya Nakashima Dblpcfbxjafh}; Alex Sim {Alex Sim Dblphfxeggg}; Jinoh Kim {Jinoh Kim Dblpbhxeaff}
