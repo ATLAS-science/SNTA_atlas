@@ -1,6 +1,6 @@
 # SNTA Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/SNTA_atlas/**
+**Open the atlas: https://atlas-science.github.io/SNTA_atlas/**
 
 A map of the people of **SNTA, the International Workshop on Systems and Network Telemetry and Analytics (Scalable Network Traffic Analytics in 2018)**: a workshop on measuring computer systems and networks and learning from these measurements.
 

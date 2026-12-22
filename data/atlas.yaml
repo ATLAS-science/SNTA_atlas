@@ -3,8 +3,8 @@ id: snta
 short: "SNTA"
 name: "International Workshop on Systems and Network Telemetry and Analytics (Scalable Network Traffic Analytics in 2018)"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/SNTA_atlas
-site: https://zebozebo702.github.io/SNTA_atlas/
+repo: https://github.com/ATLAS-science/SNTA_atlas
+site: https://atlas-science.github.io/SNTA_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at SNTA, the International Workshop on Systems and Network Telemetry and Analytics (Scalable Network Traffic Analytics in 2018):
   a workshop on measuring computer systems and networks and learning from these measurements. It began in 2018 with ICDCS in Vienna as the International Workshop on Scalable Network Traffic Analytics; from 2019 to 2024 it met with HPDC as the Workshop on Systems and Network Telemetry and Analytics, keeping its count.
